@@ -1,0 +1,21 @@
+diff --git a/data/signatures.json b/data/signatures.json
+index bb3b9aa..394cb2d 100644
+--- a/data/signatures.json
++++ b/data/signatures.json
+@@ -4,2 +4,2 @@
+-    "version":  "2026.10.25.9a30a57d",
+-    "generatedAt":  "2026-10-25T10:18:05Z",
++    "version":  "2026.10.28.9a30a57d",
++    "generatedAt":  "2026-10-28T10:20:24Z",
+@@ -11 +11 @@
+-                        "retrievedAt":  "2026-10-25T10:18:03Z",
++                        "retrievedAt":  "2026-10-28T10:20:22Z",
+@@ -23 +23 @@
+-                        "retrievedAt":  "2026-10-25T10:18:04Z",
++                        "retrievedAt":  "2026-10-28T10:20:23Z",
+@@ -35 +35 @@
+-                        "retrievedAt":  "2026-10-25T10:18:04Z",
++                        "retrievedAt":  "2026-10-28T10:20:23Z",
+@@ -48 +48 @@
+-                        "retrievedAt":  "2026-10-25T10:18:04Z",
++                        "retrievedAt":  "2026-10-28T10:20:23Z",
